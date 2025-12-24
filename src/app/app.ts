@@ -24,7 +24,7 @@ export class AppComponent implements OnInit {
   // ============ TODOS OS PARÂMETROS DA API ============
   
   // 1. seed (obrigatório)
-  seed: string = 'avatar'; // FEITO
+  seed: string = 'Avatar'; // FEITO
   
   // 2. size (1-2048)
   size: number = 200; // FEITO
@@ -94,7 +94,6 @@ export class AppComponent implements OnInit {
     { value: 'concernedFear', label: 'Preocupado com Medo', icon: '😨' },
     { value: 'contempt', label: 'Desprezo', icon: '😒' },
     { value: 'cute', label: 'Fofo', icon: '🥰' },
-    { value: 'cyclops', label: 'Ciclope', icon: '👁️' },
     { value: 'driven', label: 'Determinado', icon: '💪' },
     { value: 'eatingHappy', label: 'Comendo Feliz', icon: '😋' },
     { value: 'explaining', label: 'Explicando', icon: '🗣️' },
@@ -103,7 +102,6 @@ export class AppComponent implements OnInit {
     { value: 'hectic', label: 'Hectico', icon: '😅' },
     { value: 'lovingGrin1', label: 'Sorriso Amoroso 1', icon: '😊' },
     { value: 'lovingGrin2', label: 'Sorriso Amoroso 2', icon: '😍' },
-    { value: 'monster', label: 'Monstro', icon: '👹' },
     { value: 'old', label: 'Velho', icon: '🧓' },
     { value: 'rage', label: 'Raiva', icon: '😡' },
     { value: 'serious', label: 'Sério', icon: '😠' },
@@ -136,7 +134,6 @@ export class AppComponent implements OnInit {
     { value: 'bangs', label: 'Franja', icon: '👧' },
     { value: 'bangs2', label: 'Franja 2', icon: '💇‍♀️' },
     { value: 'bantuKnots', label: 'Nós Bantu', icon: '👩‍🦱' },
-    { value: 'bear', label: 'Urso', icon: '🧸' },
     { value: 'bun', label: 'Coque', icon: '👱‍♀️' },
     { value: 'bun2', label: 'Coque 2', icon: '💁‍♀️' },
     { value: 'buns', label: 'Coques', icon: '👩‍🦰' },
@@ -230,43 +227,7 @@ export class AppComponent implements OnInit {
     { value: 'sunglasses', label: 'Óculos escuros', icon: '🕶️' },
     { value: 'sunglasses2', label: 'Óculos escuros 2', icon: '😎' }
   ];
-  
-  // graphic (COMPLETO da documentação)
-  graphicOptions: AvatarOption[] = [
-    { value: 'none', label: 'Nenhum', icon: '❌' },
-    { value: 'bat', label: 'Morcego', icon: '🦇' },
-    { value: 'bear', label: 'Urso', icon: '🧸' },
-    { value: 'cumbia', label: 'Cumbia', icon: '🎵' },
-    { value: 'deer', label: 'Cervo', icon: '🦌' },
-    { value: 'diamond', label: 'Diamante', icon: '💎' },
-    { value: 'hola', label: 'Hola', icon: '👋' },
-    { value: 'pizza', label: 'Pizza', icon: '🍕' },
-    { value: 'resist', label: 'Resistir', icon: '✊' },
-    { value: 'skull', label: 'Caveira', icon: '💀' },
-    { value: 'skullOutline', label: 'Caveira Contorno', icon: '☠️' }
-  ];
-  
-  // hat (COMPLETO da documentação)
-  hatOptions: AvatarOption[] = [
-    { value: 'none', label: 'Nenhum', icon: '❌' },
-    { value: 'beanie', label: 'Gorro', icon: '🧢' },
-    { value: 'turban', label: 'Turbante', icon: '👳‍♂️' },
-    { value: 'flatCap', label: 'Boné Plano', icon: '🧢' }
-  ];
-  
-  // pet (COMPLETO da documentação)
-  petOptions: AvatarOption[] = [
-    { value: 'none', label: 'Nenhum', icon: '❌' },
-    { value: 'cat', label: 'Gato', icon: '🐱' },
-    { value: 'dog', label: 'Cachorro', icon: '🐶' }
-  ];
-  
-  // body (COMPLETO da documentação)
-  bodyOptions: AvatarOption[] = [
-    { value: 'default', label: 'Padrão', icon: '👤' },
-    { value: 'chest', label: 'Peito', icon: '💪' },
-    { value: 'breasts', label: 'Seios', icon: '👩' }
-  ];
+
   
   // ============ ESTADO DA APLICAÇÃO ============
   avatarUrl: string = '';
@@ -350,7 +311,7 @@ export class AppComponent implements OnInit {
   
   
   reset(): void {
-    this.seed = 'avatar';
+    this.seed = 'Avatar';
     this.size = 200;
     this.backgroundColor = '#b6e3f4';
     this.radius = 0;
