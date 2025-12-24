@@ -363,7 +363,7 @@ export class AppComponent implements OnInit {
     this.clothingColor = '#4a5fa8';
     this.face = 'calm';
     this.accessories = 'none';
-    this.head = 'short';
+    this.head = 'short1';
     this.facialHair = 'none';
     this.generateAvatar();
   }
